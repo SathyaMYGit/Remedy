@@ -1,0 +1,12 @@
+# AutoGen AgentChat and OpenAI extension
+autogen-agentchat
+autogen-ext[openai]
+
+# Flask framework
+flask
+
+# Environment variable loader
+python-dotenv
+
+# (Optional) If you're using Flask, ensure any async compatibility:
+# Flask 2.x includes async support; no extra needed for this.
